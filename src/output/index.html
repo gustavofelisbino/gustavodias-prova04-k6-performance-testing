@@ -10,7 +10,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Test Report: 2026-10-31 05:11</title>
+    <title>Fauna Brasileira Ameaçada — Relatório de Performance k6</title>
     <style>
       * {
         margin: 0;
@@ -473,7 +473,7 @@
       <header>
         <h1>
           <svg width="50" height="45" viewBox="0 0 50 45" fill="none"><path d="M31.968 34.681a2.007 2.007 0 002.011-2.003c0-1.106-.9-2.003-2.011-2.003a2.007 2.007 0 00-2.012 2.003c0 1.106.9 2.003 2.012 2.003z" fill="white"></path><path d="M39.575 0L27.154 16.883 16.729 9.31 0 45h50L39.575 0zM23.663 37.17l-2.97-4.072v4.072h-2.751V22.038l2.75 1.989v7.66l3.659-5.014 2.086 1.51-3.071 4.21 3.486 4.776h-3.189v.001zm8.305.17c-2.586 0-4.681-2.088-4.681-4.662 0-1.025.332-1.972.896-2.743l4.695-6.435 2.086 1.51-2.239 3.07a4.667 4.667 0 013.924 4.6c0 2.572-2.095 4.66-4.681 4.66z" fill="white"></path></svg>
-          Test Report: 2026-10-31 05:11
+          Fauna Brasileira Ameaçada — Relatório de Performance k6
         </h1>
       </header>
 
@@ -484,7 +484,7 @@
             <i class="fas fa-globe icon"></i>
             <h4>Total Requests</h4>
             <div class="metric-value">
-              248
+              5850
               
             </div>
           </div>
@@ -540,32 +540,15 @@
           <tbody>
             
               <tr>
-                <td><b>get_contacts</b></td>
-                
-                  <td class="">151.12</td>
-                
-                  <td class="">142.59</td>
-                
-                  <td class="">151.10</td>
-                
-                  <td class="">164.01</td>
-                
-                  <td class="">153.35</td>
-                
-                  <td class="">154.90</td>
-                 
-              </tr>
-            
-              <tr>
                 <td><b>http_req_blocked</b></td>
                 
-                  <td class="">7.51</td>
+                  <td class="">6.02</td>
                 
                   <td class="">0.00</td>
                 
                   <td class="">0.00</td>
                 
-                  <td class="">377.50</td>
+                  <td class="">2455.48</td>
                 
                   <td class="">0.00</td>
                 
@@ -576,13 +559,13 @@
               <tr>
                 <td><b>http_req_connecting</b></td>
                 
-                  <td class="">3.40</td>
+                  <td class="">2.85</td>
                 
                   <td class="">0.00</td>
                 
                   <td class="">0.00</td>
                 
-                  <td class="">150.18</td>
+                  <td class="">2169.57</td>
                 
                   <td class="">0.00</td>
                 
@@ -593,64 +576,302 @@
               <tr>
                 <td><b>http_req_duration</b></td>
                 
-                  <td class="">85.56</td>
+                  <td class="">168.97</td>
                 
-                  <td class="">7.64</td>
+                  <td class="">131.72</td>
                 
-                  <td class="">86.06</td>
+                  <td class="">137.52</td>
                 
-                  <td class="">164.01</td>
+                  <td class="">3055.89</td>
                 
-                  <td class="">152.29</td>
+                  <td class="good">142.29</td>
                 
-                  <td class="">153.35</td>
+                  <td class="">142.60</td>
+                 
+              </tr>
+            
+              <tr>
+                <td><b>http_req_duration{especie:2433681}</b></td>
+                
+                  <td class="">170.91</td>
+                
+                  <td class="">131.86</td>
+                
+                  <td class="">137.53</td>
+                
+                  <td class="">2991.09</td>
+                
+                  <td class="good">142.40</td>
+                
+                  <td class="">142.56</td>
+                 
+              </tr>
+            
+              <tr>
+                <td><b>http_req_duration{especie:2434450}</b></td>
+                
+                  <td class="">161.87</td>
+                
+                  <td class="">131.82</td>
+                
+                  <td class="">137.55</td>
+                
+                  <td class="">3055.89</td>
+                
+                  <td class="good">142.32</td>
+                
+                  <td class="">142.61</td>
+                 
+              </tr>
+            
+              <tr>
+                <td><b>http_req_duration{especie:2435292}</b></td>
+                
+                  <td class="">173.58</td>
+                
+                  <td class="">131.88</td>
+                
+                  <td class="">137.50</td>
+                
+                  <td class="">2999.31</td>
+                
+                  <td class="good">138.65</td>
+                
+                  <td class="">142.53</td>
+                 
+              </tr>
+            
+              <tr>
+                <td><b>http_req_duration{especie:2436346}</b></td>
+                
+                  <td class="">178.57</td>
+                
+                  <td class="">131.85</td>
+                
+                  <td class="">137.49</td>
+                
+                  <td class="">2997.98</td>
+                
+                  <td class="good">142.21</td>
+                
+                  <td class="">142.87</td>
+                 
+              </tr>
+            
+              <tr>
+                <td><b>http_req_duration{especie:2436351}</b></td>
+                
+                  <td class="">186.67</td>
+                
+                  <td class="">131.76</td>
+                
+                  <td class="">137.55</td>
+                
+                  <td class="">2960.24</td>
+                
+                  <td class="good">142.24</td>
+                
+                  <td class="">142.83</td>
+                 
+              </tr>
+            
+              <tr>
+                <td><b>http_req_duration{especie:2436482}</b></td>
+                
+                  <td class="">151.10</td>
+                
+                  <td class="">131.72</td>
+                
+                  <td class="">137.48</td>
+                
+                  <td class="">1541.43</td>
+                
+                  <td class="good">142.12</td>
+                
+                  <td class="">142.46</td>
+                 
+              </tr>
+            
+              <tr>
+                <td><b>http_req_duration{especie:2436666}</b></td>
+                
+                  <td class="">161.64</td>
+                
+                  <td class="">131.78</td>
+                
+                  <td class="">137.48</td>
+                
+                  <td class="">1609.05</td>
+                
+                  <td class="good">142.22</td>
+                
+                  <td class="">142.53</td>
+                 
+              </tr>
+            
+              <tr>
+                <td><b>http_req_duration{especie:2440314}</b></td>
+                
+                  <td class="">175.86</td>
+                
+                  <td class="">131.86</td>
+                
+                  <td class="">137.48</td>
+                
+                  <td class="">3055.78</td>
+                
+                  <td class="good">142.14</td>
+                
+                  <td class="">142.50</td>
+                 
+              </tr>
+            
+              <tr>
+                <td><b>http_req_duration{especie:2440898}</b></td>
+                
+                  <td class="">171.89</td>
+                
+                  <td class="">131.76</td>
+                
+                  <td class="">137.57</td>
+                
+                  <td class="">2988.72</td>
+                
+                  <td class="good">142.39</td>
+                
+                  <td class="">142.75</td>
+                 
+              </tr>
+            
+              <tr>
+                <td><b>http_req_duration{especie:2479185}</b></td>
+                
+                  <td class="">160.92</td>
+                
+                  <td class="">131.80</td>
+                
+                  <td class="">137.55</td>
+                
+                  <td class="">1596.22</td>
+                
+                  <td class="good">142.28</td>
+                
+                  <td class="">142.62</td>
+                 
+              </tr>
+            
+              <tr>
+                <td><b>http_req_duration{especie:2479359}</b></td>
+                
+                  <td class="">145.18</td>
+                
+                  <td class="">131.78</td>
+                
+                  <td class="">137.48</td>
+                
+                  <td class="">859.84</td>
+                
+                  <td class="good">138.52</td>
+                
+                  <td class="">142.54</td>
+                 
+              </tr>
+            
+              <tr>
+                <td><b>http_req_duration{especie:2480516}</b></td>
+                
+                  <td class="">169.34</td>
+                
+                  <td class="">131.78</td>
+                
+                  <td class="">137.55</td>
+                
+                  <td class="">2949.32</td>
+                
+                  <td class="good">142.38</td>
+                
+                  <td class="">142.70</td>
+                 
+              </tr>
+            
+              <tr>
+                <td><b>http_req_duration{especie:5219426}</b></td>
+                
+                  <td class="">188.72</td>
+                
+                  <td class="">131.74</td>
+                
+                  <td class="">137.53</td>
+                
+                  <td class="">1786.00</td>
+                
+                  <td class="good">142.33</td>
+                
+                  <td class="">142.69</td>
+                 
+              </tr>
+            
+              <tr>
+                <td><b>http_req_duration{especie:5220096}</b></td>
+                
+                  <td class="">168.98</td>
+                
+                  <td class="">131.79</td>
+                
+                  <td class="">137.52</td>
+                
+                  <td class="">2970.96</td>
+                
+                  <td class="good">142.36</td>
+                
+                  <td class="">142.60</td>
                  
               </tr>
             
               <tr>
                 <td><b>http_req_receiving</b></td>
                 
-                  <td class="">0.88</td>
+                  <td class="">0.19</td>
                 
-                  <td class="">0.00</td>
+                  <td class="">0.02</td>
                 
-                  <td class="">0.00</td>
+                  <td class="">0.11</td>
                 
-                  <td class="">8.82</td>
+                  <td class="">137.52</td>
                 
-                  <td class="">3.42</td>
+                  <td class="">0.23</td>
                 
-                  <td class="">4.99</td>
+                  <td class="">0.33</td>
                  
               </tr>
             
               <tr>
                 <td><b>http_req_sending</b></td>
                 
-                  <td class="">0.20</td>
+                  <td class="">0.05</td>
                 
-                  <td class="">0.00</td>
+                  <td class="">0.02</td>
                 
-                  <td class="">0.00</td>
+                  <td class="">0.05</td>
                 
-                  <td class="">9.86</td>
+                  <td class="">0.15</td>
                 
-                  <td class="">0.53</td>
+                  <td class="">0.08</td>
                 
-                  <td class="">0.58</td>
+                  <td class="">0.09</td>
                  
               </tr>
             
               <tr>
                 <td><b>http_req_tls_handshaking</b></td>
                 
-                  <td class="">3.55</td>
+                  <td class="">2.34</td>
                 
                   <td class="">0.00</td>
                 
                   <td class="">0.00</td>
                 
-                  <td class="">156.11</td>
+                  <td class="">945.70</td>
                 
                   <td class="">0.00</td>
                 
@@ -661,34 +882,51 @@
               <tr>
                 <td><b>http_req_waiting</b></td>
                 
-                  <td class="">84.48</td>
+                  <td class="">168.73</td>
                 
-                  <td class="">7.64</td>
+                  <td class="">131.59</td>
                 
-                  <td class="">85.30</td>
+                  <td class="">137.35</td>
                 
-                  <td class="">162.29</td>
+                  <td class="">3055.79</td>
                 
-                  <td class="">151.92</td>
+                  <td class="">142.11</td>
                 
-                  <td class="">152.40</td>
+                  <td class="">142.40</td>
                  
               </tr>
             
               <tr>
                 <td><b>iteration_duration</b></td>
                 
-                  <td class="">186.43</td>
+                  <td class="">2192.97</td>
                 
-                  <td class="">160.34</td>
+                  <td class="">1135.49</td>
                 
-                  <td class="">171.46</td>
+                  <td class="">2185.35</td>
                 
-                  <td class="">674.62</td>
+                  <td class="">6301.54</td>
                 
-                  <td class="">174.88</td>
+                  <td class="">2982.19</td>
                 
-                  <td class="">180.11</td>
+                  <td class="">3079.05</td>
+                 
+              </tr>
+            
+              <tr>
+                <td><b>tempo_consulta_especie</b></td>
+                
+                  <td class="">168.97</td>
+                
+                  <td class="">131.72</td>
+                
+                  <td class="">137.52</td>
+                
+                  <td class="">3055.89</td>
+                
+                  <td class="good">142.29</td>
+                
+                  <td class="">142.60</td>
                  
               </tr>
             
@@ -710,11 +948,11 @@
             <tbody>
               
                 <tr>
-                  <td><b>content_OK</b></td>
+                  <td><b>especies_integras</b></td>
                   
-                    <td class="good">1.00</td>
+                    <td class="">1.00</td>
                   
-                    <td class="">124.00</td>
+                    <td class="">5850.00</td>
                   
                     <td class="">0.00</td>
                    
@@ -728,7 +966,7 @@
                   
                     <td class="">0.00</td>
                   
-                    <td class="">248.00</td>
+                    <td class="">5850.00</td>
                    
     
                 </tr>
@@ -737,6 +975,26 @@
           </table>
         
 
+        
+          <h4><i class="fas fa-calculator"></i> Counters</h4>
+          <table class="pure-table pure-table-striped">
+            <thead>
+              <tr>
+                <th></th>
+                <th>Count</th> 
+              </tr>
+            </thead>
+            <tbody>
+              
+                <tr>
+                  <td><b>especies_consultadas</b></td>
+                  
+                    <td class="">5850.00</td>
+                    
+                </tr>
+              
+            </tbody>
+          </table>
         
 
         
@@ -754,7 +1012,7 @@
                   <i class="fas fa-eye icon"></i>
                   <div class="stat-row">
                     <span class="stat-label">Passed</span>
-                    <span class="stat-value">124</span>
+                    <span class="stat-value">40950</span>
                   </div>
                   <div class="stat-row">
                     <span class="stat-label">Failed</span>
@@ -769,11 +1027,11 @@
                   <i class="fas fa-redo icon"></i>
                   <div class="stat-row">
                     <span class="stat-label">Total</span>
-                    <span class="stat-value">124</span>
+                    <span class="stat-value">5850</span>
                   </div>
                   <div class="stat-row">
                     <span class="stat-label">Rate</span>
-                    <span class="stat-value">12.21/s</span>
+                    <span class="stat-value">27.82/s</span>
                   </div>
                 </div>
               
@@ -787,7 +1045,7 @@
                 </div>
                 <div class="stat-row">
                   <span class="stat-label">Max</span>
-                  <span class="stat-value">5</span>
+                  <span class="stat-value">92</span>
                 </div>
               </div>
 
@@ -797,14 +1055,14 @@
                 <div class="stat-row">
                   <span class="stat-label">Total</span>
                   <span class="stat-value">
-                    248
+                    5850
                     
                   </span>
                 </div>
                 <div class="stat-row">
                   <span class="stat-label">Rate</span>
                   <span class="stat-value">
-                    24.41/s
+                    27.82/s
                     
                   </span>
                 </div>
@@ -815,11 +1073,11 @@
                 <i class="fas fa-cloud-download-alt icon"></i>
                 <div class="stat-row">
                   <span class="stat-label">Total</span>
-                  <span class="stat-value">0.50 MB</span>
+                  <span class="stat-value">9.39 MB</span>
                 </div>
                 <div class="stat-row">
                   <span class="stat-label">Rate</span>
-                  <span class="stat-value">0.05 mB/s</span>
+                  <span class="stat-value">0.04 mB/s</span>
                 </div>
               </div>
 
@@ -828,7 +1086,7 @@
                 <i class="fas fa-cloud-upload-alt icon"></i>
                 <div class="stat-row">
                   <span class="stat-label">Total</span>
-                  <span class="stat-value">0.03 MB</span>
+                  <span class="stat-value">0.47 MB</span>
                 </div>
                 <div class="stat-row">
                   <span class="stat-label">Rate</span>
@@ -858,8 +1116,44 @@
               <tbody>
                 
                   <tr class="checkDetails">
-                    <td width="50%">GET Contacts - Status 200</td>
-                    <td class="good">124</td>
+                    <td width="50%">status é 200</td>
+                    <td class="good">5850</td>
+                    <td class="">0</td>
+                  </tr>
+                
+                  <tr class="checkDetails">
+                    <td width="50%">responde dentro do SLA de 6800ms</td>
+                    <td class="good">5850</td>
+                    <td class="">0</td>
+                  </tr>
+                
+                  <tr class="checkDetails">
+                    <td width="50%">Content-Type é JSON</td>
+                    <td class="good">5850</td>
+                    <td class="">0</td>
+                  </tr>
+                
+                  <tr class="checkDetails">
+                    <td width="50%">retorna a espécie solicitada (key)</td>
+                    <td class="good">5850</td>
+                    <td class="">0</td>
+                  </tr>
+                
+                  <tr class="checkDetails">
+                    <td width="50%">nome científico confere</td>
+                    <td class="good">5850</td>
+                    <td class="">0</td>
+                  </tr>
+                
+                  <tr class="checkDetails">
+                    <td width="50%">taxonomia confere (reino, classe e família)</td>
+                    <td class="good">5850</td>
+                    <td class="">0</td>
+                  </tr>
+                
+                  <tr class="checkDetails">
+                    <td width="50%">espécie aceita pela taxonomia (ACCEPTED/SPECIES)</td>
+                    <td class="good">5850</td>
                     <td class="">0</td>
                   </tr>
                 
