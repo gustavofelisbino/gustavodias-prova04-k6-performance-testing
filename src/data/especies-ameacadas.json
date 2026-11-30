@@ -1,0 +1,114 @@
+[
+  {
+    "key": 5219426,
+    "nomeCientifico": "Panthera onca",
+    "nomePopular": "Onça-pintada",
+    "classe": "Mammalia",
+    "familia": "Felidae",
+    "iucn": "NT"
+  },
+  {
+    "key": 2479359,
+    "nomeCientifico": "Anodorhynchus hyacinthinus",
+    "nomePopular": "Arara-azul-grande",
+    "classe": "Aves",
+    "familia": "Psittacidae",
+    "iucn": "VU"
+  },
+  {
+    "key": 2436482,
+    "nomeCientifico": "Leontopithecus rosalia",
+    "nomePopular": "Mico-leão-dourado",
+    "classe": "Mammalia",
+    "familia": "Callitrichidae",
+    "iucn": "EN"
+  },
+  {
+    "key": 2440314,
+    "nomeCientifico": "Inia geoffrensis",
+    "nomePopular": "Boto-cor-de-rosa",
+    "classe": "Mammalia",
+    "familia": "Iniidae",
+    "iucn": "EN"
+  },
+  {
+    "key": 2436346,
+    "nomeCientifico": "Myrmecophaga tridactyla",
+    "nomePopular": "Tamanduá-bandeira",
+    "classe": "Mammalia",
+    "familia": "Myrmecophagidae",
+    "iucn": "VU"
+  },
+  {
+    "key": 2434450,
+    "nomeCientifico": "Chrysocyon brachyurus",
+    "nomePopular": "Lobo-guará",
+    "classe": "Mammalia",
+    "familia": "Canidae",
+    "iucn": "NT"
+  },
+  {
+    "key": 2433681,
+    "nomeCientifico": "Pteronura brasiliensis",
+    "nomePopular": "Ariranha",
+    "classe": "Mammalia",
+    "familia": "Mustelidae",
+    "iucn": "EN"
+  },
+  {
+    "key": 2435292,
+    "nomeCientifico": "Trichechus inunguis",
+    "nomePopular": "Peixe-boi-da-amazônia",
+    "classe": "Mammalia",
+    "familia": "Trichechidae",
+    "iucn": "VU"
+  },
+  {
+    "key": 2480516,
+    "nomeCientifico": "Harpia harpyja",
+    "nomePopular": "Gavião-real (harpia)",
+    "classe": "Aves",
+    "familia": "Accipitridae",
+    "iucn": "VU"
+  },
+  {
+    "key": 2440898,
+    "nomeCientifico": "Tapirus terrestris",
+    "nomePopular": "Anta",
+    "classe": "Mammalia",
+    "familia": "Tapiridae",
+    "iucn": "VU"
+  },
+  {
+    "key": 5220096,
+    "nomeCientifico": "Priodontes maximus",
+    "nomePopular": "Tatu-canastra",
+    "classe": "Mammalia",
+    "familia": "Dasypodidae",
+    "iucn": "VU"
+  },
+  {
+    "key": 2479185,
+    "nomeCientifico": "Cyanopsitta spixii",
+    "nomePopular": "Ararinha-azul",
+    "classe": "Aves",
+    "familia": "Psittacidae",
+    "iucn": "EW"
+  },
+  {
+    "key": 2436666,
+    "nomeCientifico": "Brachyteles arachnoides",
+    "nomePopular": "Muriqui-do-sul",
+    "classe": "Mammalia",
+    "familia": "Atelidae",
+    "iucn": "CR"
+  },
+  {
+    "key": 2436351,
+    "nomeCientifico": "Bradypus torquatus",
+    "nomePopular": "Preguiça-de-coleira",
+    "classe": "Mammalia",
+    "familia": "Bradypodidae",
+    "iucn": "VU"
+  }
+]
