@@ -5,11 +5,37 @@ on:
     branches: [master]
   pull_request:
     branches: [master]
+  workflow_dispatch:
   schedule:
     - cron: '0 12 * * *'
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
+  lint:
+    name: Qualidade de código (Prettier)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Verificar formatação
+        run: npm run verify
+
   run-test:
+    name: Teste de carga — Fauna Brasileira Ameaçada
+    needs: lint
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -17,7 +43,28 @@ jobs:
 
       - name: Setup K6
         uses: grafana/setup-k6-action@v1.2.2
+
       - name: Run local k6 test
         uses: grafana/run-k6-action@v1.4.0
+        env:
+          K6_WEB_DASHBOARD: true
+          K6_WEB_DASHBOARD_EXPORT: src/output/dashboard.html
         with:
           path: src/tests
+
+      - name: Publicar resumo no Job Summary
+        if: always()
+        run: |
+          if [ -f src/output/resumo.md ]; then
+            cat src/output/resumo.md >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "Resumo não gerado." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Upload dos relatórios
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: relatorios-k6
+          path: src/output/
+          retention-days: 30
